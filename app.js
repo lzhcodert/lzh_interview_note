@@ -208,7 +208,7 @@
         navHtml +
       '</div>';
 
-    document.title = post.title + ' · 个人面试专栏';
+    document.title = post.title + ' · 个人专栏';
   }
 
   function render() {
@@ -225,7 +225,7 @@
       els.filters.hidden = false;
       els.hint.hidden = false;
       els.postView.hidden = true;
-      document.title = '个人面试专栏 · 面试专用博客';
+      document.title = '个人专栏';
       renderChips();
       renderList();
     }
