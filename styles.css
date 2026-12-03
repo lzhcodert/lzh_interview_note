@@ -283,6 +283,8 @@ main { max-width: 1080px; margin: 0 auto; padding-top: 14px; padding-bottom: 56p
   background: var(--blue);
 }
 .section p { margin: 0 0 10px; color: #3a3a3c; font-size: 14px; line-height: 1.85; }
+.post-figure { margin: 14px 0 18px; padding: 12px 10px; background: var(--surface); border: .5px solid var(--line); border-radius: 12px; overflow-x: auto; }
+.post-figure svg { display: block; width: 100%; height: auto; min-width: 520px; }
 .section ul { margin: 6px 0 10px; padding-left: 20px; color: #3a3a3c; }
 .section li { margin-bottom: 6px; line-height: 1.8; }
 .section code {
@@ -390,6 +392,7 @@ kbd {
 [data-theme="dark"] .summary { color: #a9d1ff; }
 [data-theme="dark"] .section p,
 [data-theme="dark"] .section ul { color: #d1d1d6; }
+[data-theme="dark"] .post-figure { background: #1c1c1e; }
 [data-theme="dark"] .section code { color: #ffb340; }
 [data-theme="dark"] .section pre { background: #0b0b0d; border: .5px solid var(--line); color: #e5e5ea; }
 [data-theme="dark"] .btn { background: var(--surface-2); }
